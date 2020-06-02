@@ -3,4 +3,6 @@ Tener un espacio donde compartir una guía para instalación de Terraform, coman
 
 [Terraform install](Terraform-Install)
 
-[Azure CLI Install](Azure-CLI-Install)
+[Azure Cli](Terraform-Install)
+
+[Configurar Azure para poder utilizar Terraform](Configurar Azure para poder utilizar Terraform)
